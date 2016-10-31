@@ -3,80 +3,80 @@
 所以有不懂的地方歡迎到巴哈私信h7a4n1k，以獲得更多幫助。
 
 
-    任務列表:
+      任務列表:
 
-    Quest001:
+      Quest001:
 
-    任務名稱: 測試任務
+      任務名稱: 測試任務
 
-    任務提要: 只是測試用的而已。
+      任務提要: 只是測試用的而已。
 
-    任務NPC: -1
+      任務NPC: -1
 
-    任務需求:
+      任務需求:
 
-      Level: 5
+        Level: 5
 
-      Item:
+        Item:
 
-        '1':
+            '1':
 
-          類別: DIAMOND_SWORD
+              類別: DIAMOND_SWORD
 
-          數量: 1
+              數量: 1
 
-    不符合任務需求訊息: '&c你並沒有達到符合的任務條件。'
+      不符合任務需求訊息: '&c你並沒有達到符合的任務條件。'
 
-    可重複執行: true
+      可重複執行: true
 
-    重複執行時間: 10000
+      重複執行時間: 10000
 
-    任務觸發事件:
+      任務觸發事件:
 
-    - TRIGGER_ON_TAKE SEND_TITLE &b成功接受任務了。
+      - TRIGGER_ON_TAKE SEND_TITLE &b成功接受任務了。
 
-    - TRIGGER_STAGE_START 2 SEND_SUBTITLE &6第二階段開始。
+      - TRIGGER_STAGE_START 2 SEND_SUBTITLE &6第二階段開始。
 
-    - TRIGGER_STAGE_FINISH 1 SEND_MESSAGE &b恭喜你完成一個階段了。
+      - TRIGGER_STAGE_FINISH 1 SEND_MESSAGE &b恭喜你完成一個階段了。
 
-    - TRIGGER_STAGE_FINISH 1 COMMAND say <player>
+      - TRIGGER_STAGE_FINISH 1 COMMAND say <player>
 
-    - TRIGGER_ON_QUIT SEND_MESSAGE &c你憑甚麼給我放棄任務！
+      - TRIGGER_ON_QUIT SEND_MESSAGE &c你憑甚麼給我放棄任務！
 
-    任務內容:
-
-      '1':
+      任務內容:
 
         '1':
 
-          任務種類: KILL_MOB
+            '1':
 
-          自訂怪物ID: Test001
+              任務種類: KILL_MOB
 
-          數量: 5
+              自訂怪物ID: Test001
 
-      '2':
+              數量: 5
 
-        '1':
+        '2':
 
-          任務種類: TALK_TO_NPC
+            '1':
 
-          目標NPC: 1
+              任務種類: TALK_TO_NPC
 
-    任務獎勵:
+              目標NPC: 1
 
-      物品:
+      任務獎勵:
 
-        '1':
+        物品:
 
-          類別: DIAMOND
+            '1':
 
-          數量: 1
+              類別: DIAMOND
 
-      金錢: 50
+              數量: 1
 
-      經驗值: 100
+        金錢: 50
 
-      友好度:
+        經驗值: 100
 
-        '0': 20
+        友好度:
+
+            '0': 20
