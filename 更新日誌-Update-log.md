@@ -4,6 +4,14 @@
 - API撰寫
 - Events & Listener
 
+#Version 1.5.9:
+- 修正了選擇在選項小於4個時會發生錯誤的BUG
+- 改善了許多GUI顯示
+- 新增了FINISH#(true/false)的對話內容
+(true/false為是否完成任務，false得重新對話)
+- 對話設定檔案中多了"是否為友好度對話"(true/false)
+- 改善指令幫助
+
 #Version 1.5.8:
 - 修正編輯器重大BUG
 - 任務提要現在改成以List資料方式儲存
