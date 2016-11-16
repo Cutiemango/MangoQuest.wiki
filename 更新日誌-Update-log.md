@@ -4,6 +4,11 @@
 - API撰寫
 - Events & Listener
 
+#Version 1.5.9_V2:
+- 新增對1.8.X版本的支援
+- 修正了yml檔案使用Unicode編碼，而在1.8版本不使用ANSI編碼讀取便會出錯的BUG
+- 改善了發送書本的code
+
 #Version 1.5.9:
 - 修正了選擇在選項小於4個時會發生錯誤的BUG
 - 改善了許多GUI顯示
