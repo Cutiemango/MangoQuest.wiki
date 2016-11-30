@@ -9,6 +9,7 @@
 - 修正使用Unicode編碼，會發生parsing error的BUG
 - 改善了發送書本的code(沒錯，又一次，因為API的方法非常有問題...
 - 改善了NoClassDefFoundError發生在前置插件未安裝時的提醒
+- 修復PaperSpigot無法使用SpigotAPI發送書本視窗，導致插件無法使用的BUG
 
 #Version 1.5.9_V2:
 - 新增對1.8.X版本的支援
