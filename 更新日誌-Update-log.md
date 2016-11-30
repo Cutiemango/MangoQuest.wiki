@@ -4,6 +4,12 @@
 - API撰寫
 - Events & Listener
 
+#Version 1.5.9_V3:
+- 新增對1.11版本的支援
+- 修正使用Unicode編碼，會發生parsing error的BUG
+- 改善了發送書本的code(沒錯，又一次，因為API的方法非常有問題...
+- 改善了NoClassDefFoundError發生在前置插件未安裝時的提醒
+
 #Version 1.5.9_V2:
 - 新增對1.8.X版本的支援
 - 修正了yml檔案使用Unicode編碼，而在1.8版本不使用ANSI編碼讀取便會出錯的BUG
