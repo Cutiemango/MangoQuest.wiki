@@ -4,6 +4,13 @@
 - API撰寫
 - Events & Listener
 
+#Version 1.6.1_V1:
+- 修復萬年BUG-任務重讀或是伺服器重啟時，任務NPC會遺失的問題(兩個人找我回報，我居然一直都沒發現...囧)
+- 修復NoSuchMethodError: 1.8無getItemInMainHand方法所造成的錯誤
+- 修復AsyncPlayerChatEvent所拋出之訊息，將其同步執行
+- 修復NPC不存在造成的BUG
+- 物品類現在可以利用GUI保存，不用再一個個右鍵點擊
+
 #Version 1.6_V3:
 - 修正編輯器無法移除任務的BUG
 - 新增物品與友好度獎勵部分改以文字新增呈現
