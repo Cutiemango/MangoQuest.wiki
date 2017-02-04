@@ -4,6 +4,15 @@
 - API撰寫
 - Events & Listener
 
+#Version 1.6.2:
+- 正式支援Shopkeepers(修復了無法開啟商店視窗的BUG)
+- 現在只要為NPC型態的Shopkeepers開啟時將會有一個交易選項，點擊即可進行交易
+- 物品儲存系統改善(現在可以正確地儲存物品副ID、附魔資料)
+- 改善前置支援插件讀取的code(移除了Double-trycatch)
+- 修復觸發任務需求必須剛好等於數量的BUG
+- 修復非op玩家可以打/mq reload指令
+- 對各位感到很抱歉，i18n(語系系統)會盡快推出，但因為工程龐大又因作者課業繁忙只能緩慢更新
+
 #Version 1.6.1_V1:
 - 修復萬年BUG-任務重讀或是伺服器重啟時，任務NPC會遺失的問題(兩個人找我回報，我居然一直都沒發現...囧)
 - 修復NoSuchMethodError: 1.8無getItemInMainHand方法所造成的錯誤
