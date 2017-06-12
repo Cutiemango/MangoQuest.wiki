@@ -3,6 +3,17 @@
 - API撰寫
 - Events
 
+#Version 1.7.2:
+- 修復： 只用一個物品造成刷洗任務進度的BUG
+- 修復： 無法完成與NPC對話的任務目標
+- 跨行問題已經得到了修正，未來任務數量將不會受限(但這版還是會)
+- 任務對話的跨行不用再空行加上色碼了，會自動判定空行且加上色碼(自動跨行系統)
+- 新增了簡體中文(近60%)的語言支援，使用方法：請到config.yml將language選項改為zh_CN
+- 有些物品名稱也能在translation.yml內修改
+- 原來的messages_zh_TW_original.yml改為original_zh_TW.yml(編排問題，覺得太醜所以改掉)
+- 直接修改或是替換original_zh_TW.yml是沒有用處的，必須換為Unicode編碼並替換到messages_zh_TW.properties內。
+- 未來將考慮和Kycraft插件做合作(？)
+
 #Version 1.7.1:
 - 修復BUG：(以下為BUG表單編號)
 - #042 - ActivateConversation選項儲存任務後消失
