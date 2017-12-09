@@ -168,7 +168,7 @@ public class QuestListener implements Listener
 	CustomObjectManager.registerObject(Class<? extends CustomQuestObject> object);
 ```
   
-註冊時須將整個Class<?>進行註冊，在你剛剛創鍵完成的任務目標後面加個.class當作參數即大功告成。  
+註冊時須將整個Class<?>進行註冊，在你剛剛創建完成的任務目標後面加個.class當作參數即大功告成。  
   
 ```java
 package me.Cutiemango.MangoQuestObjectEX;
@@ -195,4 +195,27 @@ public class Main extends JavaPlugin
 	}
 }
 ```
+## 
+**【八】、將你新做好的任務目標加進你的任務吧！**  
+在quests.yml找到你要編輯的任務，  
+並在Stages下面新增你的任務目標資料：  
+```java
+    Stages:
+      '1':
+        '1':
+          ObjectType: KILL_MOB
+          Amount: 10
+          MobType: SPIDER
+        '2':
+          ObjectType: CUSTOM_OBJECT
+          ObjectClass: me.Cutiemango.MangoQuest.questobject.CustomQuestObject
+          DamageTimes: 5
+```
+## 
+**ObjectType - 一律都必須填CUSTOM_OBJECT，因為是自訂任務目標的關係。**  
+  
+**ObjectClass - 讓系統判斷這是哪個自訂任務目標，所以要輸入你自訂任務目標的完整Class名稱。**  
+  
+**DamageTimes - 自訂義的任務參數，在示範任務目標中是受到的傷害次數。**  
+  
 ## 
