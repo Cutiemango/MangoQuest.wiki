@@ -1,7 +1,21 @@
 #Future Updates:
-- 指令權限的設定
-- API撰寫
-- Events
+- Events & 許願池
+
+#Version 1.7.7
+- 新增了記分板(任務小幫手)系統：
+- 每位玩家進入遊戲後在右邊會顯示記分板
+- 上頭顯示了正在進行以及可進行的任務進度，要找哪個NPC等等...
+- 若不想使用可以在config.yml內將enableScoreboard改為false
+- 新增了自訂任務目標的API(需要Java底子)：
+- 可以完全自訂任務目標的內容、儲存方式、讀取方式等等...
+- 可以在這裡找到詳細的教學：https://github.com/Cutiemango/MangoQuest/wiki/%E8%87%AA%E5%AE%9A%E7%BE%A9%E4%BB%BB%E5%8B%99%E7%9B%AE%E6%A8%99-Custom-Quest-Objects
+- 現在沒有使用到的NPC將不會再跳出MQ的GUI
+- 沒有使用到之定義：不是某個任務的發給人、也不是某個任務目標的回報者
+- 修復：對話內容中無法使用玩家參數<player>的問題
+- 修復：#075 - 對話內容選項重複出現，無法正常對話
+- 修復：/mqa friendpoint 指令無法正常使用的問題
+- 修復：無法使用負好感度作為獎勵的問題
+- 修復：某些狀況下防呆功能無法啟動，造成參數錯誤的問題
 
 #Version 1.7.6:
 - 此版本與先前版本之獎勵部分不相容。
