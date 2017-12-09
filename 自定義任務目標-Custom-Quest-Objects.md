@@ -45,7 +45,8 @@ public class MyCustomQuestObject extends CustomQuestObject
 	}
 ```
 
-**4.Save&Load的方法**
+**4.Save&Load的方法**  
+  
 一個任務目標的儲存與讀取是非常重要的，
 所以在新建任務目標的時候必須要Override以下這兩個方法：
 ```java
@@ -63,17 +64,17 @@ public class MyCustomQuestObject extends CustomQuestObject
 		super.save(config, objpath);
 	}
 ```
-作法如同上面的代碼，將要儲存的物件在物件名稱前面加上path的名稱並用set方法儲存即可。
-值得注意的是，load方法傳回true表示讀取成功，false表示讀取失敗，設定檔案中可能有些地方出了錯誤。
-save方法必須永遠記得加入
+作法如同上面的代碼，將要儲存的物件在物件名稱前面加上path的名稱並用set方法儲存即可。  
+值得注意的是，load方法傳回true表示讀取成功，false表示讀取失敗，設定檔案中可能有些地方出了錯誤。  
+save方法必須永遠記得加入  
 ```java
 	super.save(config, objpath);
 ```
-這一行喔，不然系統會出錯的(這一行是保存你自訂任務目標的class用的)。
+這一行喔，不然系統會出錯的(這一行是保存你自訂任務目標的class用的)。  
 
 
-**5.一些其他目標的資料修改**
-
+**5.一些其他目標的資料修改**  
+  
 ```java
 	@Override
 	public String getObjectName()
@@ -99,10 +100,14 @@ save方法必須永遠記得加入
 		return QuestChatManager.translateColor("&a受到 &f" + damageTimes + " &a次傷害");
 	}
 ```
-(選擇性)getObjectName() -更改這個自訂任務目標的目標名稱
-(必須)getProgressText() - 更改這個自訂任務目標完成一部份目標時顯示的文字內容
-(必須)toDisplayText() - 更改這個自訂任務目標顯示於任務書上的目標內容
-(必須)toTextComponent() - 同toDisplayText()，不過是使用TextComponent顯示的版本，顯示某些物品資料時可能會需要用到。
+(選擇性)getObjectName() -更改這個自訂任務目標的目標名稱  
+  
+(必須)getProgressText() - 更改這個自訂任務目標完成一部份目標時顯示的文字內容  
+  
+(必須)toDisplayText() - 更改這個自訂任務目標顯示於任務書上的目標內容  
+  
+(必須)toTextComponent() - 同toDisplayText()，不過是使用TextComponent顯示的版本，顯示某些物品資料時可能會需要用到。  
+  
 
 **6.註冊你的監聽器並監測你的任務目標！**  
   
