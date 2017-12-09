@@ -100,13 +100,16 @@ save方法必須永遠記得加入
 		return QuestChatManager.translateColor("&a受到 &f" + damageTimes + " &a次傷害");
 	}
 ```
-(選擇性)getObjectName() - **更改這個自訂任務目標的目標名稱  **  
+**(選擇性)getObjectName() - 更改這個自訂任務目標的目標名稱**  
 例：受到傷害次數  
-(必須)getProgressText() - **更改這個自訂任務目標完成一部份目標時顯示的文字內容  **  
+  
+**(必須)getProgressText() - 更改這個自訂任務目標完成一部份目標時顯示的文字內容**  
 例：「任務名稱」受到 5 次傷害 進度：(1/5)  
-(必須)toDisplayText() - **更改這個自訂任務目標顯示於任務書上的目標內容  **  
+  
+**(必須)toDisplayText() - 更改這個自訂任務目標顯示於任務書上的目標內容**  
 例：「任務名稱」受到 5 次傷害  
-(必須)toTextComponent() - **同toDisplayText()，不過是使用TextComponent顯示的版本，顯示某些物品資料時可能會需要用到。  **   
+  
+**(必須)toTextComponent() - 同toDisplayText()，不過是使用TextComponent顯示的版本，顯示某些物品資料時可能會需要用到。 **   
 例：「任務名稱」提交 [物品] 給 NPC001  
 (物品會是有物品資料浮現的，需要用TextComponent下去做才可以)  
 
