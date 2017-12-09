@@ -1,8 +1,8 @@
 今天來教學如何建立一個自定義的任務目標吧！  
 (這個部分必須要有點java基礎才能使用唷~)
-
+## 
 **1. 將你的插件專案的Build Path加入MangoQuest插件！**  
-  
+## 
 **2. 在你的插件專案中新增一個class並繼承me.Cutiemango.MangoQuest.questobject.CustomQuestObject：**  
   
 繼承後將需要被實作的load方法先創建Override。  
@@ -25,7 +25,8 @@ public class MyCustomQuestObject extends CustomQuestObject
 }
 
 ```
-  
+## 
+
 **3.開始建立你想要的目標！**  
   
 這裡以"受到傷害次數"為例，宣告一個int變數儲存玩家需要受到多少次傷害才算完成任務目標。  
@@ -44,7 +45,7 @@ public class MyCustomQuestObject extends CustomQuestObject
 		damageTimes = i;
 	}
 ```
-
+## 
 **4.Save&Load的方法**  
   
 一個任務目標的儲存與讀取是非常重要的，
@@ -72,7 +73,7 @@ save方法必須永遠記得加入
 ```
 這一行喔，不然系統會出錯的(這一行是保存你自訂任務目標的class用的)。  
 
-
+## 
 **5.一些其他目標的資料修改**  
   
 ```java
@@ -100,6 +101,7 @@ save方法必須永遠記得加入
 		return QuestChatManager.translateColor("&a受到 &f" + damageTimes + " &a次傷害");
 	}
 ```
+## 
 **(選擇性)getObjectName() - 更改這個自訂任務目標的目標名稱**  
 例：受到傷害次數  
   
@@ -109,10 +111,10 @@ save方法必須永遠記得加入
 **(必須)toDisplayText() - 更改這個自訂任務目標顯示於任務書上的目標內容**  
 例：「任務名稱」受到 5 次傷害  
   
-**(必須)toTextComponent() - 同toDisplayText()，不過是使用TextComponent顯示的版本，顯示某些物品資料時可能會需要用到。 **   
+**(必須)toTextComponent() - 同toDisplayText()，不過是使用TextComponent顯示的版本，顯示某些物品資料時可能會需要用到**   
 例：「任務名稱」提交 [物品] 給 NPC001  
 (物品會是有物品資料浮現的，需要用TextComponent下去做才可以)  
-
+## 
 **6.註冊你的監聽器並監測你的任務目標！**  
   
 本次示範中，需要的目標為「受到傷害次數」，應監聽的事件便為EntityDamageEvent。  
@@ -158,7 +160,7 @@ public class QuestListener implements Listener
 	}
 }
 ```
-
+## 
 **7.完成後必須在主class(onEnable方法內)註冊你的任務目標！**  
 註冊方法為：
   
@@ -193,3 +195,4 @@ public class Main extends JavaPlugin
 	}
 }
 ```
+## 
