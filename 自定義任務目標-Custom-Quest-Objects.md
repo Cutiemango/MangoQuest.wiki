@@ -3,7 +3,7 @@
 
 **1. 將你的插件專案的Build Path加入MangoQuest插件！**  
   
-**2. 在你的插件專案中新增一個class並繼承me.Cutiemango.questobjects.CustomQuestObject：**  
+**2. 在你的插件專案中新增一個class並繼承me.Cutiemango.MangoQuest.questobject.CustomQuestObject：**  
   
 繼承後將需要被實作的load方法先創建Override。  
 
@@ -11,7 +11,7 @@
 package me.Cutiemango.MangoQuestObjectEX;
 
 import me.Cutiemango.MangoQuest.QuestIO;
-import me.Cutiemango.MangoQuest.questobjects.CustomQuestObject;
+import me.Cutiemango.MangoQuest.questobject.CustomQuestObject;
 
 public class MyCustomQuestObject extends CustomQuestObject
 {
@@ -29,7 +29,7 @@ public class MyCustomQuestObject extends CustomQuestObject
 **3.開始建立你想要的目標！**  
   
 這裡以"受到傷害次數"為例，宣告一個int變數儲存玩家需要受到多少次傷害才算完成任務目標。  
-順便將Getter與Setter宣告起來。  
+順便將Getter與Setter宣告起來。 
   
 ```java
 	private int damageTimes;
@@ -45,7 +45,66 @@ public class MyCustomQuestObject extends CustomQuestObject
 	}
 ```
 
-**4.註冊你的監聽器並監測你的任務目標！**  
+**4.Save&Load的方法**
+一個任務目標的儲存與讀取是非常重要的，
+所以在新建任務目標的時候必須要Override以下這兩個方法：
+```java
+	@Override
+	public boolean load(QuestIO config, String path)
+	{
+		damageTimes = config.getInt(path + "DamageTimes");
+		return true;
+	}
+	
+	@Override
+	public void save(QuestIO config, String objpath)
+	{
+		config.set(objpath + "DamageTimes", damageTimes);
+		super.save(config, objpath);
+	}
+```
+作法如同上面的代碼，將要儲存的物件在物件名稱前面加上path的名稱並用set方法儲存即可。
+值得注意的是，load方法傳回true表示讀取成功，false表示讀取失敗，設定檔案中可能有些地方出了錯誤。
+save方法必須永遠記得加入
+```java
+	super.save(config, objpath);
+```
+這一行喔，不然系統會出錯的(這一行是保存你自訂任務目標的class用的)。
+
+
+**5.一些其他目標的資料修改**
+
+```java
+	@Override
+	public String getObjectName()
+	{
+		return "受到傷害次數";
+	}
+	
+	@Override
+	public String getProgressText(QuestObjectProgress qop)
+	{
+		return toDisplayText() + " " + I18n.locMsg("CommandInfo.Progress", Integer.toString(qop.getProgress()),Integer.toString(damageTimes));
+	}
+	
+	@Override
+	public TextComponent toTextComponent(boolean isFinished)
+	{
+		return new TextComponent(toDisplayText());
+	}
+
+	@Override
+	public String toDisplayText()
+	{
+		return QuestChatManager.translateColor("&a受到 &f" + damageTimes + " &a次傷害");
+	}
+```
+(選擇性)getObjectName() -更改這個自訂任務目標的目標名稱
+(必須)getProgressText() - 更改這個自訂任務目標完成一部份目標時顯示的文字內容
+(必須)toDisplayText() - 更改這個自訂任務目標顯示於任務書上的目標內容
+(必須)toTextComponent() - 同toDisplayText()，不過是使用TextComponent顯示的版本，顯示某些物品資料時可能會需要用到。
+
+**6.註冊你的監聽器並監測你的任務目標！**  
   
 本次示範中，需要的目標為「受到傷害次數」，應監聽的事件便為EntityDamageEvent。  
 code如下，如有不懂再找作者吧！  
@@ -91,11 +150,11 @@ public class QuestListener implements Listener
 }
 ```
 
-**5.完成後必須在主class(onEnable方法內)註冊你的任務目標！**  
+**7.完成後必須在主class(onEnable方法內)註冊你的任務目標！**  
 註冊方法為：
   
 ```java
-CustomObjectManager.registerObject(Class<? extends CustomQuestObject> object);
+	CustomObjectManager.registerObject(Class<? extends CustomQuestObject> object);
 ```
   
 註冊時須將整個Class<?>進行註冊，在你剛剛創鍵完成的任務目標後面加個.class當作參數即大功告成。  
