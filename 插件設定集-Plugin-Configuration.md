@@ -1,16 +1,15 @@
-##
-Requirements / 需求設定集：
+**Requirements / 需求設定集：**
 ```java
-  Requirements:
-    Level: 1
-    Quest: []
-    Item:
-      '1':
-        ==: org.bukkit.inventory.ItemStack
-        type: RAW_BEEF
-    Money: 12345.6
-    SkillAPIClass: "需求職業"
-    SkillAPILevel: 87
+Requirements:
+  Level: 1
+  Quest: []
+  Item:
+    '1':
+      ==: org.bukkit.inventory.ItemStack
+      type: RAW_BEEF
+  Money: 12345.6
+  SkillAPIClass: "需求職業"
+  SkillAPILevel: 87
 // Level: [整數] 需求等級
 // Quest: [清單物件] 需求任務
 // - "ExampleQuest"
