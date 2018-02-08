@@ -46,3 +46,21 @@ TriggerEvents:
 // WAIT - 等待(秒)
 ```
 ##
+
+** BaseAction - 對話參數設定集 **
+```java
+// 不須額外參數：
+// CHANGE_PAGE# - 換頁
+// CHANGE_LINE# - 換行
+// BUTTON# - 小按鈕[▼]
+// EXIT# - 退出對話(不會有任何提示)
+
+// SENTENCE#[文字] - 普通的一行字
+// NPC_TALK#[文字]@[NPC ID] - 由NPC來發話
+// CHOICE#[選擇內部ID] - 開啟選擇
+// COMMAND#[指令] - 由小黑窗發送指令
+// WAIT#[ticks] - 等待指定的ticks數執行下一個動作
+// FINISH#[true/false] - 結束對話(true/false表示是否完成對話)
+// TAKE_QUEST#[任務內部ID] - 接受任務/拒絕任務之選項(對話觸發任務專用)
+// GIVE_ADVANCEMENT#[進度ID] - 仍在開發中
+```
