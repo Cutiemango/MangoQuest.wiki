@@ -47,7 +47,7 @@ TriggerEvents:
 ```
 ##
 
-** BaseAction - 對話參數設定集 **
+**BaseAction - 對話參數設定集**
 ```java
 // 不須額外參數：
 // CHANGE_PAGE# - 換頁
