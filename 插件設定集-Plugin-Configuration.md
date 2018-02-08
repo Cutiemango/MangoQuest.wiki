@@ -1,4 +1,4 @@
-**Requirements / 需求設定集：**
+**Requirements / 需求設定集**
 ```java
 Requirements:
   Level: 1
