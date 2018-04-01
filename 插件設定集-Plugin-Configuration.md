@@ -68,6 +68,8 @@ TriggerEvents:
 
 // 範例： "COMMAND say hi <player>" - 透過小黑窗向<player>說嗨
 ```
+##
+
 **GUIOptions - 自定義互動對話選項**
 
 透過設定此功能，你可以輕鬆地讓NPC成為你心中想成為的樣子！
@@ -82,15 +84,15 @@ TriggerEvents:
 
 GUIOptions底下的第一行是自訂名稱，也是日後要將此對話選項加入NPC的依據。
 
-**(必要)DisplayText：**這個對話選項在NPC介面中顯示的訊息
+**(必要)DisplayText：這個對話選項在NPC介面中顯示的訊息**
 
-**(選擇性)HoverText：**這個對話選項在NPC介面中顯示的浮空訊息
+(選擇性)HoverText：這個對話選項在NPC介面中顯示的浮空訊息
 
-**(必要)ClickEvent：**這個對話選項在被玩家觸發後所觸發的事件
+**(必要)ClickEvent：這個對話選項在被玩家觸發後所觸發的事件**
 
 其設定方式完全與上方 TriggerEvents / 觸發物件設定集 的內容相同。
 
-**(選擇性)Requirements：**要顯示此對話選項在NPC介面中所需滿足的需求，若玩家未達成則不會顯示此選項。
+(選擇性)Requirements：要顯示此對話選項在NPC介面中所需滿足的需求，若玩家未達成則不會顯示此選項。
 
 其設定方式完全與上方 Requirements / 需求設定集 的內容相同。
 
@@ -100,4 +102,4 @@ GUIOptions底下的第一行是自訂名稱，也是日後要將此對話選項�
 
 若還有問題，歡迎到Discord找作者討論！
 
-```
+##
