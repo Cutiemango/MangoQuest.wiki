@@ -96,9 +96,19 @@ GUIOptions底下的第一行是自訂名稱，也是日後要將此對話選項�
 
 其設定方式完全與上方 Requirements / 需求設定集 的內容相同。
 
-綜合以上所說明的內容，用一個範例來做為此次教學的結束：
-
+設定完這個GUIOptions後，大概會長成這樣：
 ![](https://i.imgur.com/Yr3Sng8.png)
+
+之後在該NPC的根目錄下加入：
+
+```java
+GUIOptions:
+- "Teleport"
+- "(其他你需要的對話選項)"
+```
+
+就大功告成。
+![](https://i.imgur.com/N4fsNgH.png)
 
 若還有問題，歡迎到Discord找作者討論！
 
