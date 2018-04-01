@@ -49,12 +49,14 @@ TriggerEvents:
 
 **BaseAction - 對話參數設定集**
 ```java
+// 請注意，玩家替代參數是<player>
 // 不須額外參數：
 // CHANGE_PAGE# - 換頁
 // CHANGE_LINE# - 換行
 // BUTTON# - 小按鈕[▼]
 // EXIT# - 退出對話(不會有任何提示)
 
+// 需要額外參數：
 // SENTENCE#[文字] - 普通的一行字
 // NPC_TALK#[文字]@[NPC ID] - 由NPC來發話
 // CHOICE#[選擇內部ID] - 開啟選擇
@@ -63,4 +65,29 @@ TriggerEvents:
 // FINISH#[true/false] - 結束對話(true/false表示是否完成對話)
 // TAKE_QUEST#[任務內部ID] - 接受任務/拒絕任務之選項(對話觸發任務專用)
 // GIVE_ADVANCEMENT#[進度ID] - 仍在開發中
+
+// 範例： "COMMAND say hi <player>" - 透過小黑窗向<player>說嗨
+```
+
+**GUIOptions - 自定義互動對話選項**
+透過設定此功能，你可以輕鬆地讓NPC成為你心中想成為的樣子！
+如何設定呢？請先打開您的npc.yml：
+![](https://i.imgur.com/aFNB0c7.png)
+
+於npc.yml新增一個GUIOptions段落，並按照以下新增：
+![](https://i.imgur.com/pP8zJgS.png)
+
+GUIOptions底下的第一行是自訂名稱，也是日後要將此對話選項加入NPC的依據。
+
+(必要)DisplayText：這個對話選項在NPC介面中顯示的訊息
+(選擇性)HoverText：這個對話選項在NPC介面中顯示的浮空訊息
+(必要)ClickEvent：這個對話選項在被玩家觸發後所觸發的事件
+其設定方式完全與上方 TriggerEvents / 觸發物件設定集 的內容相同。
+(選擇性)Requirements：要顯示此對話選項在NPC介面中所需滿足的需求，若玩家未達成則不會顯示此選項。
+其設定方式完全與上方 Requirements / 需求設定集 的內容相同。
+
+綜合以上所說明的內容，用一個範例來做為此次教學的結束：
+![](https://i.imgur.com/Yr3Sng8.png)
+
+若還有問題，歡迎到Discord找作者討論！
 ```
