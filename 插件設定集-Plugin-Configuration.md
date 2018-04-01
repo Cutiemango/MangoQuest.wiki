@@ -70,7 +70,7 @@ TriggerEvents:
 ```
 ##
 
-**GUIOptions - 自定義互動對話選項**
+**GUIOptions / 自定義互動對話選項**
 
 透過設定此功能，你可以輕鬆地讓NPC成為你心中想成為的樣子！
 
