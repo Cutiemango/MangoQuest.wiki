@@ -47,7 +47,7 @@ TriggerEvents:
 ```
 ##
 
-**BaseAction - 對話參數設定集**
+**BaseAction / 對話參數設定集**
 ```java
 // 請注意，玩家替代參數是<player>
 // 不須額外參數：
