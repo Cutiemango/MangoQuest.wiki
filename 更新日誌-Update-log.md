@@ -1,3 +1,9 @@
+#Version 1.7.9v1-v2:
+- 新增了進度系統功能的開關，config.yml內的enableAdvancements
+- 更改了任務清單的顯示
+- 現在進行中、可開始、可完成的任務會分開且正常顯示
+- 修復：java.lang.IllegalArgumentException: key
+
 #Version 1.7.9:
 - 新增任務觸發與對話選項：玩家端執行指令 / 玩家最高權限(op)執行指令 / 小黑窗端執行指令
 - [重要]針對近期Shopkeepers與UnrealShop的更新進行了支援，1.7.9版本以後僅支援：
